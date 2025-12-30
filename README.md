@@ -19,17 +19,18 @@ The REPL allows users to write and execute statements directly in the terminal, 
 ## Demo
 
 Example REPL session:
+'''
+print 1+2+3;        // 6
+print 4+-4;         // 0
+print 3 > 4;        // false
+print 3 % 2;        // 1
 
-print 1+2+3;        // 6<br>
-print 4+-4;         // 0<br>
-print 3 > 4;        // false<br>
-print 3 % 2;        // 1<br>
-<br>
-homework = 1;<br>
-if (homework == 1) {<br>
-    testEnv;<br>
-    print(_id_); // username@email.com<br>
-}<br>
+homework = 1;
+if (homework == 1) {
+    testEnv;
+    print(_id_); // username@email.com
+}
+'''
 
 ---
 
