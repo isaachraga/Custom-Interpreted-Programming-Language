@@ -19,7 +19,7 @@ The REPL allows users to write and execute statements directly in the terminal, 
 ## Demo
 
 Example REPL session:
-'''
+```
 print 1+2+3;        // 6
 print 4+-4;         // 0
 print 3 > 4;        // false
@@ -30,7 +30,7 @@ if (homework == 1) {
     testEnv;
     print(_id_); // username@email.com
 }
-'''
+```
 
 ---
 
